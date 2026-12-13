@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/NeilJoshi777/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/NeilJoshi777/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/NeilJoshi777/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1844-replace-all-digits-with-characters](https://github.com/NeilJoshi777/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/NeilJoshi777/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NeilJoshi777/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Sorting
