@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/NeilJoshi777/DSA/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/NeilJoshi777/DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/NeilJoshi777/DSA/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/NeilJoshi777/DSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/NeilJoshi777/DSA/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/NeilJoshi777/DSA/tree/master/0268-missing-number) |
 | [0282-expression-add-operators](https://github.com/NeilJoshi777/DSA/tree/master/0282-expression-add-operators) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/NeilJoshi777/DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/NeilJoshi777/DSA/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/NeilJoshi777/DSA/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/NeilJoshi777/DSA/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/NeilJoshi777/DSA/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/NeilJoshi777/DSA/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/NeilJoshi777/DSA/tree/master/1922-count-good-numbers) |
@@ -266,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/NeilJoshi777/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/NeilJoshi777/DSA/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/NeilJoshi777/DSA/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/NeilJoshi777/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/NeilJoshi777/DSA/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/NeilJoshi777/DSA/tree/master/0645-set-mismatch) |
 ## Divide and Conquer
