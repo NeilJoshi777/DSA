@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/NeilJoshi777/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/NeilJoshi777/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/NeilJoshi777/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/NeilJoshi777/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NeilJoshi777/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Sorting
 |  |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/NeilJoshi777/DSA/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/NeilJoshi777/DSA/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/NeilJoshi777/DSA/tree/master/0509-fibonacci-number) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/NeilJoshi777/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/NeilJoshi777/DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/NeilJoshi777/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/NeilJoshi777/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
