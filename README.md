@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/NeilJoshi777/DSA/tree/master/0645-set-mismatch) |
 | [1357-apply-discount-every-n-orders](https://github.com/NeilJoshi777/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/NeilJoshi777/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2262-total-appeal-of-a-string](https://github.com/NeilJoshi777/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NeilJoshi777/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/NeilJoshi777/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/NeilJoshi777/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NeilJoshi777/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2262-total-appeal-of-a-string](https://github.com/NeilJoshi777/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NeilJoshi777/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/NeilJoshi777/DSA/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/NeilJoshi777/DSA/tree/master/0509-fibonacci-number) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/NeilJoshi777/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/NeilJoshi777/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/NeilJoshi777/DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/NeilJoshi777/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/NeilJoshi777/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
