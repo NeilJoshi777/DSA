@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/NeilJoshi777/DSA/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/NeilJoshi777/DSA/tree/master/0268-missing-number) |
 | [0282-expression-add-operators](https://github.com/NeilJoshi777/DSA/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/NeilJoshi777/DSA/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/NeilJoshi777/DSA/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/NeilJoshi777/DSA/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/NeilJoshi777/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -480,4 +481,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0739-daily-temperatures](https://github.com/NeilJoshi777/DSA/tree/master/0739-daily-temperatures) |
 | [2104-sum-of-subarray-ranges](https://github.com/NeilJoshi777/DSA/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/NeilJoshi777/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
