@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/NeilJoshi777/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/NeilJoshi777/DSA/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/NeilJoshi777/DSA/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/NeilJoshi777/DSA/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/NeilJoshi777/DSA/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/NeilJoshi777/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/NeilJoshi777/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -354,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/NeilJoshi777/DSA/tree/master/0234-palindrome-linked-list) |
+| [0739-daily-temperatures](https://github.com/NeilJoshi777/DSA/tree/master/0739-daily-temperatures) |
 | [1021-remove-outermost-parentheses](https://github.com/NeilJoshi777/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/NeilJoshi777/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/NeilJoshi777/DSA/tree/master/2104-sum-of-subarray-ranges) |
@@ -469,5 +471,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0739-daily-temperatures](https://github.com/NeilJoshi777/DSA/tree/master/0739-daily-temperatures) |
 | [2104-sum-of-subarray-ranges](https://github.com/NeilJoshi777/DSA/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
