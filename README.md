@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/NeilJoshi777/DSA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/NeilJoshi777/DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/NeilJoshi777/DSA/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/NeilJoshi777/DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/NeilJoshi777/DSA/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/NeilJoshi777/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/NeilJoshi777/DSA/tree/master/0074-search-a-2d-matrix) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/NeilJoshi777/DSA/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/NeilJoshi777/DSA/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/NeilJoshi777/DSA/tree/master/0410-split-array-largest-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/NeilJoshi777/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NeilJoshi777/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/NeilJoshi777/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/NeilJoshi777/DSA/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/NeilJoshi777/DSA/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/NeilJoshi777/DSA/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/NeilJoshi777/DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NeilJoshi777/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/NeilJoshi777/DSA/tree/master/0131-palindrome-partitioning) |
