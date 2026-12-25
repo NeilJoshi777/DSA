@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0282-expression-add-operators](https://github.com/NeilJoshi777/DSA/tree/master/0282-expression-add-operators) |
 | [0319-bulb-switcher](https://github.com/NeilJoshi777/DSA/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/NeilJoshi777/DSA/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/NeilJoshi777/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/NeilJoshi777/DSA/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/NeilJoshi777/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1352-product-of-the-last-k-numbers](https://github.com/NeilJoshi777/DSA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -301,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/NeilJoshi777/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/NeilJoshi777/DSA/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/NeilJoshi777/DSA/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/NeilJoshi777/DSA/tree/master/0672-bulb-switcher-ii) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/NeilJoshi777/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Divide and Conquer
 |  |
@@ -396,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/NeilJoshi777/DSA/tree/master/0079-word-search) |
+| [0672-bulb-switcher-ii](https://github.com/NeilJoshi777/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/NeilJoshi777/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Algorithm X
 |  |
@@ -475,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/NeilJoshi777/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/NeilJoshi777/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Monotonic Stack
 |  |
